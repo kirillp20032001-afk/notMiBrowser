@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Clean solid deep-blue background -->
+    <path
+        android:fillColor="#1A6BFF"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Subtle bottom-right cyan accent sweep -->
+    <path
+        android:fillColor="#00B4FF"
+        android:pathData="M0,70 C36,54 72,56 108,34 L108,108 L0,108 Z" />
+
+    <!-- Stylized globe ring (Mi Browser vibe, slightly tweaked) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.5"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z" />
+
+    <!-- Meridian curve -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:pathData="M54,24 C41,36 41,72 54,84" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:pathData="M54,24 C67,36 67,72 54,84" />
+
+    <!-- Equator line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:pathData="M25,54 L83,54" />
+
+    <!-- Distinctive playful orange-coral orbit dot (notMi twist) -->
+    <path
+        android:fillColor="#FF6B2C"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M78,30 m-7.5,0 a7.5,7.5 0,1 1,15 0 a7.5,7.5 0,1 1,-15 0" />
+</vector>
